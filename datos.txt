@@ -1,0 +1,4 @@
+REC01;Recarga de saldo;CLARO;1;0.10
+INT01;Pago de internet;CLARO;10;0.50
+AGU01;Pago de agua potable;EMPRESA DE AGUA;5;0.30
+LUZ01;Pago de luz electrica;EMPRESA ELECTRICA;5;0.30

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lista de Servicios</title>
+<style>
+  :root {
+    --fondo: #f3f5f8;
+    --tarjeta: #ffffff;
+    --texto: #1c2430;
+    --suave: #5d6b7e;
+    --linea: #e1e6ee;
+    --cabecera: #14325c;
+    --acento: #f2b705;
+    --fila-alterna: #f7f9fc;
+    --fila-hover: #fff6d6;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 32px 16px;
+    background: var(--fondo);
+    color: var(--texto);
+    font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  }
+  .contenedor { max-width: 900px; margin: 0 auto; }
+  h2 {
+    margin: 0 0 4px;
+    font-size: 1.8rem;
+    color: var(--cabecera);
+  }
+  .subtitulo { margin: 0 0 20px; color: var(--suave); }
+  .tabla-wrap {
+    background: var(--tarjeta);
+    border: 1px solid var(--linea);
+    border-radius: 10px;
+    overflow-x: auto;
+  }
+  table { width: 100%; border-collapse: collapse; }
+  thead th {
+    background: var(--cabecera);
+    color: #fff;
+    text-align: left;
+    padding: 14px 16px;
+    font-weight: 600;
+    border-bottom: 4px solid var(--acento);
+    white-space: nowrap;
+  }
+  tbody td { padding: 12px 16px; border-bottom: 1px solid var(--linea); }
+  tbody tr:nth-child(even) { background: var(--fila-alterna); }
+  tbody tr:hover { background: var(--fila-hover); }
+  tbody tr:last-child td { border-bottom: none; }
+  td:first-child { font-weight: 600; color: var(--cabecera); white-space: nowrap; }
+  td:last-child { color: var(--suave); }
+  @media (max-width: 520px) {
+    thead th, tbody td { padding: 10px 10px; font-size: 0.9rem; }
+  }
+</style>
+</head>
+
+<body>
+<div class="contenedor">
+<h2>Lista de Servicios</h2>
+<p class="subtitulo">Servicios y pagos disponibles en Ecuador</p>
+<div class="tabla-wrap">
+<table><thead><tr><th>Código</th><th>Servicio</th><th>Proveedor</th></tr></thead><tbody><tr><td>REC01</td><td>Recarga de saldo</td><td>CLARO</td></tr><tr><td>REC02</td><td>Recarga de saldo</td><td>MOVISTAR</td></tr><tr><td>REC03</td><td>Recarga de saldo</td><td>CNT</td></tr><tr><td>REC04</td><td>Recarga de saldo</td><td>TUENTI</td></tr><tr><td>PLN01</td><td>Pago de plan celular</td><td>CLARO</td></tr><tr><td>PLN02</td><td>Pago de plan celular</td><td>MOVISTAR</td></tr><tr><td>PLN03</td><td>Pago de plan celular</td><td>CNT</td></tr><tr><td>INT01</td><td>Pago de internet</td><td>CLARO</td></tr><tr><td>INT02</td><td>Pago de internet</td><td>NETLIFE</td></tr><tr><td>INT03</td><td>Pago de internet</td><td>XTRIM</td></tr><tr><td>INT04</td><td>Pago de internet</td><td>CNT</td></tr><tr><td>INT05</td><td>Pago de internet</td><td>PUNTONET</td></tr><tr><td>INT06</td><td>Pago de internet</td><td>ETAPA</td></tr><tr><td>TEL01</td><td>Pago de telefonía fija</td><td>CNT</td></tr><tr><td>TEL02</td><td>Pago de telefonía fija</td><td>ETAPA</td></tr><tr><td>TVC01</td><td>Televisión por cable</td><td>DIRECTV</td></tr><tr><td>TVC02</td><td>Televisión por cable</td><td>CLARO TV</td></tr><tr><td>TVC03</td><td>Televisión por cable</td><td>XTRIM TV</td></tr><tr><td>AGU01</td><td>Pago de agua potable</td><td>EMPRESA DE AGUA</td></tr><tr><td>AGU02</td><td>Pago de agua potable</td><td>EPMAPS</td></tr><tr><td>AGU03</td><td>Pago de agua potable</td><td>INTERAGUA</td></tr><tr><td>AGU04</td><td>Pago de agua potable</td><td>ETAPA</td></tr><tr><td>LUZ01</td><td>Pago de luz eléctrica</td><td>EMPRESA ELECTRICA</td></tr><tr><td>LUZ02</td><td>Pago de luz eléctrica</td><td>EMPRESA ELÉCTRICA QUITO</td></tr><tr><td>LUZ03</td><td>Pago de luz eléctrica</td><td>CNEL EP</td></tr><tr><td>LUZ04</td><td>Pago de luz eléctrica</td><td>CENTROSUR</td></tr><tr><td>LUZ05</td><td>Pago de luz eléctrica</td><td>EMPRESA ELÉCTRICA AMBATO</td></tr><tr><td>BAS01</td><td>Recolección de basura</td><td>EMASEO</td></tr><tr><td>BAS02</td><td>Recolección de basura</td><td>EMAC</td></tr><tr><td>GAS01</td><td>Gas doméstico</td><td>DURAGAS</td></tr><tr><td>PRE01</td><td>Impuesto predial</td><td>MUNICIPIO DE QUITO</td></tr><tr><td>PRE02</td><td>Impuesto predial</td><td>MUNICIPIO DE GUAYAQUIL</td></tr><tr><td>PRE03</td><td>Impuesto predial</td><td>MUNICIPIO DE CUENCA</td></tr><tr><td>VEH01</td><td>Matrícula vehicular</td><td>ANT</td></tr><tr><td>VEH02</td><td>Impuesto vehicular</td><td>SRI</td></tr><tr><td>VEH03</td><td>Multas de tránsito</td><td>ANT</td></tr><tr><td>SRI01</td><td>Declaración de impuesto a la renta</td><td>SRI</td></tr><tr><td>SRI02</td><td>Declaración de IVA</td><td>SRI</td></tr><tr><td>SRI03</td><td>Pago de RIMPE</td><td>SRI</td></tr><tr><td>IES01</td><td>Aportes y planillas</td><td>IESS</td></tr><tr><td>IES02</td><td>Pago de préstamos</td><td>BIESS</td></tr><tr><td>TAR01</td><td>Pago de tarjeta de crédito</td><td>BANCO PICHINCHA</td></tr><tr><td>TAR02</td><td>Pago de tarjeta de crédito</td><td>BANCO GUAYAQUIL</td></tr><tr><td>TAR03</td><td>Pago de tarjeta de crédito</td><td>PRODUBANCO</td></tr><tr><td>COO01</td><td>Pago de crédito</td><td>COOPERATIVA JEP</td></tr><tr><td>REG01</td><td>Trámites de cédula y pasaporte</td><td>REGISTRO CIVIL</td></tr></tbody></table>
+</div>
+</div>
+</body>
+</html>

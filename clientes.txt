@@ -1,0 +1,5 @@
+1700000001;Juan;Pérez;0990000001;juan.perez@example.com
+1700000002;María;Gómez;0990000002;maria.gomez@example.com
+1700000003;Carlos;Andrade;0990000003;carlos.andrade@example.com
+1700000004;Lucía;Torres;0990000004;lucia.torres@example.com
+1700000005;Pedro;Vega;0990000005;pedro.vega@example.com

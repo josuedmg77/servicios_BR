@@ -1,0 +1,10 @@
+[
+  {"codigo": "PRV01", "nombre": "CLARO", "telefono": "1800-100-001", "ciudad": "Quito"},
+  {"codigo": "PRV02", "nombre": "MOVISTAR", "telefono": "1800-100-002", "ciudad": "Quito"},
+  {"codigo": "PRV03", "nombre": "CNT", "telefono": "1800-100-003", "ciudad": "Quito"},
+  {"codigo": "PRV04", "nombre": "NETLIFE", "telefono": "1800-100-004", "ciudad": "Guayaquil"},
+  {"codigo": "PRV05", "nombre": "XTRIM", "telefono": "1800-100-005", "ciudad": "Guayaquil"},
+  {"codigo": "PRV06", "nombre": "ETAPA", "telefono": "1800-100-006", "ciudad": "Cuenca"},
+  {"codigo": "PRV07", "nombre": "EMPRESA ELÉCTRICA QUITO", "telefono": "1800-100-007", "ciudad": "Quito"},
+  {"codigo": "PRV08", "nombre": "EPMAPS", "telefono": "1800-100-008", "ciudad": "Quito"}
+]

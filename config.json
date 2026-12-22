@@ -1,0 +1,13 @@
+
+[
+  {
+    "tipoArchivo": "DB",
+    "nombreArchivo": "datos.json",
+    "tipoSalida": "VENTANA",
+    "nombreArchivoHTML": "lista.html",
+    "nombrePlantillaHTML": "plantillaHTML.txt",
+    "DB_Database": "jdbc:mysql://localhost:3308/serviciosbd",
+    "DB_User": "admin",
+    "DB_Password": "admin"
+  }
+]

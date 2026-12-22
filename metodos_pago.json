@@ -1,0 +1,6 @@
+[
+  {"codigo": "MET01", "nombre": "Efectivo", "descripcion": "Pago en ventanilla con dinero en efectivo"},
+  {"codigo": "MET02", "nombre": "Tarjeta de crédito", "descripcion": "Pago con tarjeta de crédito"},
+  {"codigo": "MET03", "nombre": "Tarjeta de débito", "descripcion": "Pago con tarjeta de débito"},
+  {"codigo": "MET04", "nombre": "Transferencia bancaria", "descripcion": "Pago por transferencia desde el banco"}
+]

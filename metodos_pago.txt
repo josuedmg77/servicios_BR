@@ -1,0 +1,4 @@
+MET01;Efectivo;Pago en ventanilla con dinero en efectivo
+MET02;Tarjeta de crédito;Pago con tarjeta de crédito
+MET03;Tarjeta de débito;Pago con tarjeta de débito
+MET04;Transferencia bancaria;Pago por transferencia desde el banco

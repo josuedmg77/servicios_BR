@@ -1,0 +1,8 @@
+[
+  {"codigo": "PAG01", "codigoCliente": "1700000001", "codigoServicio": "INT01", "codigoMetodoPago": "MET02", "monto": 25.5, "fecha": "2026-12-01", "estado": "PAGADO"},
+  {"codigo": "PAG02", "codigoCliente": "1700000002", "codigoServicio": "LUZ02", "codigoMetodoPago": "MET04", "monto": 18.75, "fecha": "2026-12-03", "estado": "PAGADO"},
+  {"codigo": "PAG03", "codigoCliente": "1700000001", "codigoServicio": "REC01", "codigoMetodoPago": "MET01", "monto": 5.0, "fecha": "2026-12-05", "estado": "PAGADO"},
+  {"codigo": "PAG04", "codigoCliente": "1700000003", "codigoServicio": "AGU02", "codigoMetodoPago": "MET03", "monto": 12.4, "fecha": "2026-12-10", "estado": "PENDIENTE"},
+  {"codigo": "PAG05", "codigoCliente": "1700000004", "codigoServicio": "PLN02", "codigoMetodoPago": "MET02", "monto": 30.0, "fecha": "2026-12-12", "estado": "PAGADO"},
+  {"codigo": "PAG06", "codigoCliente": "1700000005", "codigoServicio": "SRI02", "codigoMetodoPago": "MET04", "monto": 46.8, "fecha": "2026-12-15", "estado": "PENDIENTE"}
+]

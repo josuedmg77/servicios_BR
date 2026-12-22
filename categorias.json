@@ -1,0 +1,7 @@
+[
+  {"codigo": "CAT01", "nombre": "Telefonía móvil", "descripcion": "Recargas y planes de celular"},
+  {"codigo": "CAT02", "nombre": "Internet y televisión", "descripcion": "Pagos de internet y televisión por cable"},
+  {"codigo": "CAT03", "nombre": "Servicios básicos", "descripcion": "Agua, luz, gas y recolección de basura"},
+  {"codigo": "CAT04", "nombre": "Impuestos y trámites", "descripcion": "Predial, vehicular, SRI y registro civil"},
+  {"codigo": "CAT05", "nombre": "Financiero", "descripcion": "Tarjetas, préstamos y créditos"}
+]

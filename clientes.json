@@ -1,0 +1,7 @@
+[
+  {"cedula": "1700000001", "nombre": "Juan", "apellido": "Pérez", "telefono": "0990000001", "correo": "juan.perez@example.com"},
+  {"cedula": "1700000002", "nombre": "María", "apellido": "Gómez", "telefono": "0990000002", "correo": "maria.gomez@example.com"},
+  {"cedula": "1700000003", "nombre": "Carlos", "apellido": "Andrade", "telefono": "0990000003", "correo": "carlos.andrade@example.com"},
+  {"cedula": "1700000004", "nombre": "Lucía", "apellido": "Torres", "telefono": "0990000004", "correo": "lucia.torres@example.com"},
+  {"cedula": "1700000005", "nombre": "Pedro", "apellido": "Vega", "telefono": "0990000005", "correo": "pedro.vega@example.com"}
+]

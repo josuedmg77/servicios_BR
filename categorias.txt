@@ -1,0 +1,5 @@
+CAT01;Telefonía móvil;Recargas y planes de celular
+CAT02;Internet y televisión;Pagos de internet y televisión por cable
+CAT03;Servicios básicos;Agua, luz, gas y recolección de basura
+CAT04;Impuestos y trámites;Predial, vehicular, SRI y registro civil
+CAT05;Financiero;Tarjetas, préstamos y créditos

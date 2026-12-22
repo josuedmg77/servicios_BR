@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lista de Servicios</title>
+<style>
+  :root {
+    --fondo: #f3f5f8;
+    --tarjeta: #ffffff;
+    --texto: #1c2430;
+    --suave: #5d6b7e;
+    --linea: #e1e6ee;
+    --cabecera: #14325c;
+    --acento: #f2b705;
+    --fila-alterna: #f7f9fc;
+    --fila-hover: #fff6d6;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 32px 16px;
+    background: var(--fondo);
+    color: var(--texto);
+    font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  }
+  .contenedor { max-width: 900px; margin: 0 auto; }
+  h2 {
+    margin: 0 0 4px;
+    font-size: 1.8rem;
+    color: var(--cabecera);
+  }
+  .subtitulo { margin: 0 0 20px; color: var(--suave); }
+  .tabla-wrap {
+    background: var(--tarjeta);
+    border: 1px solid var(--linea);
+    border-radius: 10px;
+    overflow-x: auto;
+  }
+  table { width: 100%; border-collapse: collapse; }
+  thead th {
+    background: var(--cabecera);
+    color: #fff;
+    text-align: left;
+    padding: 14px 16px;
+    font-weight: 600;
+    border-bottom: 4px solid var(--acento);
+    white-space: nowrap;
+  }
+  tbody td { padding: 12px 16px; border-bottom: 1px solid var(--linea); }
+  tbody tr:nth-child(even) { background: var(--fila-alterna); }
+  tbody tr:hover { background: var(--fila-hover); }
+  tbody tr:last-child td { border-bottom: none; }
+  td:first-child { font-weight: 600; color: var(--cabecera); white-space: nowrap; }
+  td:last-child { color: var(--suave); }
+  @media (max-width: 520px) {
+    thead th, tbody td { padding: 10px 10px; font-size: 0.9rem; }
+  }
+</style>
+</head>
+
+<body>
+<div class="contenedor">
+<h2>Lista de Servicios</h2>
+<p class="subtitulo">Servicios y pagos disponibles en Ecuador</p>
+<div class="tabla-wrap">
+</ListaServicios>
+</div>
+</div>
+</body>
+</html>
