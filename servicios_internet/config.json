@@ -6,7 +6,7 @@
     "tipoSalida": "VENTANA",
     "nombreArchivoHTML": "lista.html",
     "nombrePlantillaHTML": "plantillaHTML.txt",
-    "DB_Database": "jdbc:mysql://localhost:3308/serviciosbd",
+    "DB_Database": "jdbc:mysql://localhost:3308/serviciosdb",
     "DB_User": "admin",
     "DB_Password": "admin"
   }

@@ -27,7 +27,7 @@ public class ClienteRepositorioDB implements ClienteRepositorio {
     public List<Cliente> getAll() {
         try (Connection conexion = DriverManager.getConnection(DB_Database, DB_User, DB_Password);
              Statement sentencia = conexion.createStatement();
-             ResultSet rs = sentencia.executeQuery("SELECT * FROM clientes")) {
+             ResultSet rs = sentencia.executeQuery("SELECT * FROM cliente")) {
 
             List<Cliente> lista = new ArrayList<>();
             while (rs.next()) {

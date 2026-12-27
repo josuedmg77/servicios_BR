@@ -17,9 +17,9 @@ import vic.infraestructura.CrudDB;
 // Da funcionamiento a los botones del formulario de cada pestaña
 public class ControladorCRUD {
     private static final Map<String, String> TABLAS = Map.of(
-            "Servicios", "servicios", "Proveedores", "proveedores",
-            "Categorías", "categorias", "Clientes", "clientes",
-            "Métodos de pago", "metodos_pago", "Pagos", "pagos");
+            "Servicios", "servicio", "Proveedores", "proveedor",
+            "Categorías", "categoria", "Clientes", "cliente",
+            "Métodos de pago", "metodo_pago", "Pagos", "pago");
 
     private interface Accion {
         void ejecutar() throws SQLException;

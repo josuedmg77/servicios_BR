@@ -27,7 +27,7 @@ public class ProveedorRepositorioDB implements ProveedorRepositorio {
     public List<Proveedor> getAll() {
         try (Connection conexion = DriverManager.getConnection(DB_Database, DB_User, DB_Password);
              Statement sentencia = conexion.createStatement();
-             ResultSet rs = sentencia.executeQuery("SELECT * FROM proveedores")) {
+             ResultSet rs = sentencia.executeQuery("SELECT * FROM proveedor")) {
 
             List<Proveedor> lista = new ArrayList<>();
             while (rs.next()) {

@@ -1,0 +1,17 @@
+Ponga aqui los logos en formato PNG (de preferencia con fondo transparente).
+Nombre del archivo: el proveedor en minusculas, sin tildes y con _ en lugar de espacios.
+
+claro.png
+movistar.png
+cnt.png
+netlife.png
+xtrim.png
+etapa.png
+tuenti.png
+directv.png
+epmaps.png
+empresa_electrica_quito.png
+banco_pichincha.png
+
+"CLARO TV" y "XTRIM TV" usan claro.png y xtrim.png.
+Si falta un logo se muestra una etiqueta de color con el nombre.

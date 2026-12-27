@@ -27,15 +27,15 @@ public class PagoRepositorioDB implements PagoRepositorio {
     public List<Pago> getAll() {
         try (Connection conexion = DriverManager.getConnection(DB_Database, DB_User, DB_Password);
              Statement sentencia = conexion.createStatement();
-             ResultSet rs = sentencia.executeQuery("SELECT * FROM pagos")) {
+             ResultSet rs = sentencia.executeQuery("SELECT * FROM pago")) {
 
             List<Pago> lista = new ArrayList<>();
             while (rs.next()) {
                 lista.add(new Pago(
                         rs.getString("codigo"),
-                        rs.getString("codigo_cliente"),
-                        rs.getString("codigo_servicio"),
-                        rs.getString("codigo_metodo_pago"),
+                        rs.getString("codigoCliente"),
+                        rs.getString("codigoServicio"),
+                        rs.getString("codigoMetodoPago"),
                         rs.getDouble("monto"),
                         rs.getString("fecha"),
                         rs.getString("estado")));

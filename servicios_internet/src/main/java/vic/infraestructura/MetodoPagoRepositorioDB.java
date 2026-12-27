@@ -27,7 +27,7 @@ public class MetodoPagoRepositorioDB implements MetodoPagoRepositorio {
     public List<MetodoPago> getAll() {
         try (Connection conexion = DriverManager.getConnection(DB_Database, DB_User, DB_Password);
              Statement sentencia = conexion.createStatement();
-             ResultSet rs = sentencia.executeQuery("SELECT * FROM metodos_pago")) {
+             ResultSet rs = sentencia.executeQuery("SELECT * FROM metodo_pago")) {
 
             List<MetodoPago> lista = new ArrayList<>();
             while (rs.next()) {

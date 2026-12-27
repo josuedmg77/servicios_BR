@@ -19,27 +19,26 @@ public class VentanaPrincipal {
             crearVentana();
         }
 
-        // Formulario a la izquierda, pegado arriba
-        JPanel izquierda = new JPanel(new BorderLayout());
-        izquierda.add(formulario, BorderLayout.NORTH);
-
-        JPanel contenido = new JPanel(new BorderLayout());
-        contenido.add(izquierda, BorderLayout.WEST);
-        contenido.add(tabla, BorderLayout.CENTER);
-
-        pestanas.addTab(titulo, contenido);
+        pestanas.addTab(titulo, new JPanel(new BorderLayout()));
         ControladorCRUD.conectar(titulo, formulario, tabla);
+        // El diseño se aplica después, para incluir el botón Actualizar
+        pestanas.setComponentAt(pestanas.getTabCount() - 1, Tema.decorar(titulo, formulario, tabla));
     }
 
     // Se ejecuta una sola vez: crea la ventana con su barra de pestañas
     private static void crearVentana() {
         ventana = new JFrame("Servicios de Pagos");
-        ventana.setSize(1000, 600);
+        ventana.setSize(1150, 700);
         ventana.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
         ventana.setLocationRelativeTo(null);
 
         pestanas = new JTabbedPane();
+        pestanas.setFont(new java.awt.Font("Segoe UI", java.awt.Font.BOLD, 13));
+        pestanas.setBackground(Tema.FONDO);
+        pestanas.setForeground(Tema.AZUL);
+        ventana.add(Tema.banner(), BorderLayout.NORTH);
         ventana.add(pestanas, BorderLayout.CENTER);
+        Cobrar.agregar(pestanas);
 
         ventana.setVisible(true);
     }

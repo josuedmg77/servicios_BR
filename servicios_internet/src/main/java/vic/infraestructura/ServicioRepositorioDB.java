@@ -27,7 +27,7 @@ public class ServicioRepositorioDB implements ServicioRepositorio {
     public List<Servicio> getAll() {
         try (Connection conexion = DriverManager.getConnection(DB_Database, DB_User, DB_Password);
              Statement sentencia = conexion.createStatement();
-             ResultSet rs = sentencia.executeQuery("SELECT * FROM servicios")) {
+             ResultSet rs = sentencia.executeQuery("SELECT * FROM servicio")) {
 
             List<Servicio> lista = new ArrayList<>();
             while (rs.next()) {
